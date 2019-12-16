@@ -6,4 +6,4 @@ Since the timing of sending and receiving the interaction is so important, the T
 
 To alleviate the additional work of such a workflow, the TestSuite is comprised of a single TestCase rather than three separate ones as is in the TS_EntityIntegrityCheck (Checking ID, attributes and spatial variables). Three separate testcases would require three different timers with three different button presses so each testcase properly receives a set of weapon fires to check. The WeaponFireIntegrityChecker's BaseModel still contains three different methods to verify the different elements but they are all called by a single testcase.
 
-These testing methods take the interactions gathered through HLA to then be compared with the information present in the selected csv file. If every parameter is the same, then the TestSuite will give a pass rating to the SuT.
+These testing methods take the interactions gathered through HLA to then be compared with the information present in the selected csv file. If all parameters are the same, then the TestSuite will give a pass rating to the SuT.
