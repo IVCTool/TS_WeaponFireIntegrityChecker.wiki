@@ -23,7 +23,7 @@ The SuT needs to connect to the federation and publish every weapon fire in the 
 ## Test Steps
 
 ### The Sut steps
-The SuT should do the following operation. For development purpose only, a Simulated System Under Test (SiSut) called WeaponFireAgent executes the following steps based on configuration added in the RuntimeConfig/IVCTsut folder.
+The SuT should do the following operation. For development purposes only, a Simulated System Under Test (SiSut) called WeaponFireAgent executes the following steps based on configuration added in the RuntimeConfig/IVCTsut folder.
 
 1. The SuT connects to the federation.
 2. The SuT registers publishing of Weapon Fire Interactions.
