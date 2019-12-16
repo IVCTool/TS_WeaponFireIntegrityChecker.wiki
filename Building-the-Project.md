@@ -19,5 +19,6 @@ and replacing them with Pitch dependencies:
  - Copy also the contents of TS\_WeaponFireIntegrityChecker/build/install/TS\_WeaponFireIntegrityChecker/ folder IVCT\_Framework\_RuntimeConfig/TestSuites/
 
  - Then set the rtiHostName in IVCT’s RuntimeConfig/WeaponFireAgent/TS_WeaponFireIntegrityChecker/TcParam.json
+ - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/EntityAgent/resources/config/config.properties must be set with proper values.
 
 The badge and the SuT information should have been copied from the TestSuite to the IVCT_Framework'S RuntimeConfig.
