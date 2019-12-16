@@ -15,7 +15,7 @@ Make sure the WeaponFireAgent/WeaponFireAgent.gradle and TS_WeaponFireIntegrityC
 and replacing them with Pitch dependencies: 
 ![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
 
- - It is important to copy and paste the TS/RuntimeConfig files to the IVCT\_Framework RuntimeConfig folder without overwriting.
+ - It is important to copy and paste the TS/RuntimeConfig files to the IVCT_Framework RuntimeConfig folder without overwriting.
  - Copy also the contents of TS\_WeaponFireIntegrityChecker/build/install/TS\_WeaponFireIntegrityChecker/ folder IVCT\_Framework\_RuntimeConfig/TestSuites/
  - Then set the rtiHostName in IVCT’s RuntimeConfig/WeaponFireAgent/TS_WeaponFireIntegrityChecker/TcParam.json
  - If you are using the SiSuT (Agent), then its RuntimeConfig/IVCTsut/WeaponFireAgent/resources/config/config.properties must be set with proper values.
